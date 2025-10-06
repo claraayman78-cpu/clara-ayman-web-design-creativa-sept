@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Form</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      height: 100vh;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+    }
+
+    .container {
+      display: flex;
+      background: white;
+      width: 800px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    .left {
+      flex: 1;
+      background: #0097a7;
+      color: white;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .left h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .left p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .right {
+      flex: 1;
+      padding: 40px;
+      background: #f7f7f7;
+    }
+
+    .right h2 {
+      margin-bottom: 20px;
+      font-size: 24px;
+      color: #333;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      margin-bottom: 5px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    input, textarea {
+      margin-bottom: 15px;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    textarea {
+      resize: none;
+      height: 100px;
+    }
+
+    button {
+      background: #0097a7;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #007c8b;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Left Side -->
+    <div class="left">
+      <h2>Let's Chat</h2>
+      <p>Whether you have a question, want to start a project or simply want to connect.<br>
+      Feel free to send me a message in the contact form.</p>
+    </div>
+
+    <!-- Right Side -->
+    <div class="right">
+      <h2>Contact</h2>
+      <form>
+        <label for="name">Name *</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Email *</label>
+        <input type="email" id="email" required>
+
+        <label for="company">Company</label>
+        <input type="text" id="company">
+
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone">
+
+        <label for="message">Message</label>
+        <textarea id="message"></textarea>
+
+        <button type="submit">SUBMIT</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

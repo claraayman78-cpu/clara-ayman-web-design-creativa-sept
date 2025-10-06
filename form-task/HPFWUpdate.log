@@ -1,0 +1,42 @@
+[10-23-2022 23:52:54:266]- FWUPD(2640): ================= Firmware Update ========================
+[10-23-2022 23:52:54:267]- FWUPD(2640): Version: 2.4.1.1
+[10-23-2022 23:52:54:267]- FWUPD(2640): InitProperties - retrieve props from file 'C:\Users\fady\AppData\Local\Temp\7zS41DC\properties.ini'
+[10-23-2022 23:52:54:268]- FWUPD(2640): -\/\/\/- Properties -\/\/\/-
+[10-23-2022 23:52:54:269]- FWUPD(2640): PRINTER_SERIESNAME = HP LaserJet Professional M1130-M1210 MFP Series
+[10-23-2022 23:52:54:269]- FWUPD(2640): PRODUCT = TSUNAMI
+[10-23-2022 23:52:54:270]- FWUPD(2640): BIN_FILES = HP LaserJet Professional M1218nfs MFP, HPM1217nfw.pkg, HP LaserJet Professional M1219nfs MFP, HPM1217nfw.pkg, HP LaserJet Professional M1217nfw MFP, HPM1217nfw.pkg, HP LaserJet Professional M113* MFP, HPM1130.pkg,  HP LaserJet Professional M121*nf* MFP, HPM1210nf.pkg
+[10-23-2022 23:52:54:271]- FWUPD(2640): DRIVER_NAMES = HP LaserJet Professional M1218nfs MFP, HP LaserJet Professional M1219nfs MFP, HP LaserJet Professional M1132 MFP,HP LaserJet Professional M1134 MFP,HP LaserJet Professional M1136 MFP,HP LaserJet Professional M1137 MFP,HP LaserJet Professional M1138 MFP,HP LaserJet Professional M1139 MFP,HP LaserJet Professional M1212nf MFP,HP LaserJet Professional M1213nf MFP,HP LaserJet Professional M1214nfh MFP,HP LaserJet Professional M1216nfh MFP,HP LaserJet Professional M1219nf MFP,HP LaserJet Professional M1217nfw MFP
+[10-23-2022 23:52:54:308]- FWUPD(2640): -/\/\/\- Properties -/\/\/\-
+[10-23-2022 23:52:54:308]- FWUPD(2640): FindInstalledPrinters(driverList 14 elements)
+[10-23-2022 23:52:54:313]- FWUPD(2640):  Found NO printers with our drivername
+[10-23-2022 23:52:54:313]- FWUPD(2640): Strings(): stringsDllPath: C:\Users\fady\AppData\Local\Temp\7zS41DC\strings.dll
+[10-23-2022 23:52:54:314]- FWUPD(2640): ===>>> ERROR (gle=2, 0x2):  Msg: The system cannot find the file specified.
+  Context: LoadLibraryEx strings dll  m_sHmod == NULL
+[10-23-2022 23:53:39:479]- FWUPD(2FEC): ================= Firmware Update ========================
+[10-23-2022 23:53:39:479]- FWUPD(2FEC): Version: 2.4.1.1
+[10-23-2022 23:53:39:480]- FWUPD(2FEC): InitProperties - retrieve props from file 'C:\Users\fady\AppData\Local\Temp\7zS4251\properties.ini'
+[10-23-2022 23:53:39:482]- FWUPD(2FEC): -\/\/\/- Properties -\/\/\/-
+[10-23-2022 23:53:39:482]- FWUPD(2FEC): PRINTER_SERIESNAME = HP LaserJet Professional M1130-M1210 MFP Series
+[10-23-2022 23:53:39:483]- FWUPD(2FEC): PRODUCT = TSUNAMI
+[10-23-2022 23:53:39:483]- FWUPD(2FEC): BIN_FILES = HP LaserJet Professional M1218nfs MFP, HPM1217nfw.pkg, HP LaserJet Professional M1219nfs MFP, HPM1217nfw.pkg, HP LaserJet Professional M1217nfw MFP, HPM1217nfw.pkg, HP LaserJet Professional M113* MFP, HPM1130.pkg,  HP LaserJet Professional M121*nf* MFP, HPM1210nf.pkg
+[10-23-2022 23:53:39:484]- FWUPD(2FEC): DRIVER_NAMES = HP LaserJet Professional M1218nfs MFP, HP LaserJet Professional M1219nfs MFP, HP LaserJet Professional M1132 MFP,HP LaserJet Professional M1134 MFP,HP LaserJet Professional M1136 MFP,HP LaserJet Professional M1137 MFP,HP LaserJet Professional M1138 MFP,HP LaserJet Professional M1139 MFP,HP LaserJet Professional M1212nf MFP,HP LaserJet Professional M1213nf MFP,HP LaserJet Professional M1214nfh MFP,HP LaserJet Professional M1216nfh MFP,HP LaserJet Professional M1219nf MFP,HP LaserJet Professional M1217nfw MFP
+[10-23-2022 23:53:39:485]- FWUPD(2FEC): -/\/\/\- Properties -/\/\/\-
+[10-23-2022 23:53:39:486]- FWUPD(2FEC): FindInstalledPrinters(driverList 14 elements)
+[10-23-2022 23:53:39:491]- FWUPD(2FEC):  Found NO printers with our drivername
+[10-23-2022 23:53:39:492]- FWUPD(2FEC): Strings(): stringsDllPath: C:\Users\fady\AppData\Local\Temp\7zS4251\strings.dll
+[10-23-2022 23:53:39:493]- FWUPD(2FEC): ===>>> ERROR (gle=2, 0x2):  Msg: The system cannot find the file specified.
+  Context: LoadLibraryEx strings dll  m_sHmod == NULL
+[10-23-2022 23:54:03:213]- FWUPD(37A4): ================= Firmware Update ========================
+[10-23-2022 23:54:03:214]- FWUPD(37A4): Version: 2.4.1.1
+[10-23-2022 23:54:03:215]- FWUPD(37A4): InitProperties - retrieve props from file 'C:\Users\fady\AppData\Local\Temp\7zS42D1\properties.ini'
+[10-23-2022 23:54:03:217]- FWUPD(37A4): -\/\/\/- Properties -\/\/\/-
+[10-23-2022 23:54:03:218]- FWUPD(37A4): PRINTER_SERIESNAME = HP LaserJet Professional M1130-M1210 MFP Series
+[10-23-2022 23:54:03:218]- FWUPD(37A4): PRODUCT = TSUNAMI
+[10-23-2022 23:54:03:219]- FWUPD(37A4): BIN_FILES = HP LaserJet Professional M1218nfs MFP, HPM1217nfw.pkg, HP LaserJet Professional M1219nfs MFP, HPM1217nfw.pkg, HP LaserJet Professional M1217nfw MFP, HPM1217nfw.pkg, HP LaserJet Professional M113* MFP, HPM1130.pkg,  HP LaserJet Professional M121*nf* MFP, HPM1210nf.pkg
+[10-23-2022 23:54:03:220]- FWUPD(37A4): DRIVER_NAMES = HP LaserJet Professional M1218nfs MFP, HP LaserJet Professional M1219nfs MFP, HP LaserJet Professional M1132 MFP,HP LaserJet Professional M1134 MFP,HP LaserJet Professional M1136 MFP,HP LaserJet Professional M1137 MFP,HP LaserJet Professional M1138 MFP,HP LaserJet Professional M1139 MFP,HP LaserJet Professional M1212nf MFP,HP LaserJet Professional M1213nf MFP,HP LaserJet Professional M1214nfh MFP,HP LaserJet Professional M1216nfh MFP,HP LaserJet Professional M1219nf MFP,HP LaserJet Professional M1217nfw MFP
+[10-23-2022 23:54:03:221]- FWUPD(37A4): -/\/\/\- Properties -/\/\/\-
+[10-23-2022 23:54:03:222]- FWUPD(37A4): FindInstalledPrinters(driverList 14 elements)
+[10-23-2022 23:54:03:227]- FWUPD(37A4):  Found NO printers with our drivername
+[10-23-2022 23:54:03:228]- FWUPD(37A4): Strings(): stringsDllPath: C:\Users\fady\AppData\Local\Temp\7zS42D1\strings.dll
+[10-23-2022 23:54:03:230]- FWUPD(37A4): ===>>> ERROR (gle=2, 0x2):  Msg: The system cannot find the file specified.
+  Context: LoadLibraryEx strings dll  m_sHmod == NULL
