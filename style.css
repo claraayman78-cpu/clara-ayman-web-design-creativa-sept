@@ -1,0 +1,32 @@
+  .card img{
+width: 100%;
+padding: 0;
+display: inline-block;
+    }
+    .card:hover{
+        color: azure;
+        background-color: #8f1939;
+    }
+    .card{
+        width: 21%;
+        box-shadow: 0 0 10px;
+        float: left;
+        margin-right: 3%;
+        position: relative;
+
+    }
+
+   .con{
+    width: 90%;
+    margin: auto;
+}
+
+.padding-top-bottom{
+    padding: 4% 0%;
+
+   }   
+   .overlay{
+    background-color: rgba(0, 0, 0, 0.313);
+    height: 100%;
+    color: white;
+}
